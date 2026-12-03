@@ -78,9 +78,8 @@ static const uint8_t led_map[10][25] =
 static uint8_t g_led_orientation = 0;
 
 
-static const uint8_t S_TITLE1[] = {HZ_SU, HZ_JI, HZ_JIANG, HZ_XIN, HZ_END};
-static const uint8_t S_TITLE2[] = {HZ_ZHI, HZ_NENG, HZ_YING, HZ_JIAN, HZ_ZHUANG,
-                                   HZ_DIAO, HZ_YUAN, HZ_SAI, HZ_XIANG, HZ_END};
+static const uint8_t S_TITLE1[] = {HZ_ZHI, HZ_NENG, HZ_DAO, HZ_ZHA, HZ_END};
+static const uint8_t S_TITLE2[] = {HZ_XI, HZ_TONG, HZ_END};
 static const uint8_t S_SMG_CHECK[]  = {HZ_SHU, HZ_MA, HZ_GUAN, HZ_ZI, HZ_JIAN_B, HZ_COLON, HZ_END};
 static const uint8_t S_MOTOR_CHECK[]= {HZ_DIAN, HZ_JI_B, HZ_ZI, HZ_JIAN_B, HZ_COLON, HZ_END};
 static const uint8_t S_LED_CHECK[]  = {HZ_CAI, HZ_DENG, HZ_JU, HZ_ZHEN, HZ_COLON, HZ_END};
