@@ -1,0 +1,34 @@
+# ---- Keil MDK build outputs ----
+MDK-ARM/Output/
+MDK-ARM/Lib/
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx.bak
+MDK-ARM/JLinkLog.txt
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.sct
+*.build_log.htm
+*.htm
+!README.htm
+
+# ---- IDE / OS noise ----
+.vs/
+.idea/
+*.uvguix.*
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- Local scratch ----
+build/
+tmp/
+*.log

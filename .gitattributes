@@ -1,0 +1,14 @@
+# 统一换行：源码强制 LF 入库，Windows 上检出时按需转换
+* text=auto eol=lf
+
+# Keil 工程与启动文件保留 CRLF（MDK 对启动文件换行敏感）
+*.uvprojx  text eol=crlf
+*.uvoptx   text eol=crlf
+*.s        text eol=crlf
+
+# 二进制
+*.png binary
+*.jpg binary
+*.pdf binary
+*.axf binary
+*.hex binary
